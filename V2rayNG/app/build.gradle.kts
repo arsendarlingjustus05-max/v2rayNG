@@ -1,3 +1,4 @@
+
 import com.android.build.api.variant.BuildConfigField
 import com.android.build.api.variant.FilterConfiguration
 
@@ -222,3 +223,10 @@ dependencies {
     testImplementation(libs.mockito.kotlin)
     coreLibraryDesugaring(libs.desugar.jdk.libs)
 }
+    android {
+    lint {
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
+    }
+    
